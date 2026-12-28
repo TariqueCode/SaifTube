@@ -24,13 +24,13 @@ Future updates can be checked and installed from within the app.
 | Package | `bd.info.saif.tube` |
 | Minimum Android | 6.0 (API 23) |
 | Target Android | 15 (API 35) |
-| APK size | 3,332,312 bytes (3.18 MB) |
+| APK size | 3,340,504 bytes (3.19 MB) |
 | Official channel | [SaifTube on Telegram](https://t.me/Saif_Tube) |
 
 **APK SHA-256**
 
 ```text
-ee5824c69dd6c418f139fa82cb53f051991453badd6b2e5e722a30b3531586d1
+874f1d3eb30bfb1b5cc38ac077266f65135c0920cee90823c44c08e76f0af5c4
 ```
 
 ## Features
