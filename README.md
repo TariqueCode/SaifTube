@@ -9,7 +9,7 @@ This repository is the official home for SaifTube APK downloads and releases.
 ## Download and installation
 
 1. Open the [latest release](https://github.com/TariqueCode/SaifTube/releases/latest).
-2. Download **`SaifTube-v1.0.1.apk`**.
+2. Download **`SaifTube-v1.0.2.apk`**.
 3. Open the downloaded file on your Android device.
 4. If Android asks, allow your browser or file manager to **install unknown apps**.
 5. Tap **Install**, then open SaifTube.
@@ -20,7 +20,7 @@ Future updates can be checked and installed from within the app via About, then 
 
 | Item | Details |
 | --- | --- |
-| Latest version | 1.0.1  |
+| Latest version | 1.0.2 |
 | Package | `bd.info.saif.tube` |
 | Minimum Android | 6.0 (API 23) |
 | Target Android | 15 (API 35) |
@@ -30,7 +30,7 @@ Future updates can be checked and installed from within the app via About, then 
 **APK SHA-256**
 
 ```text
-93f30d4e21dbb30a6860a747cede852b982fd5fecedde551f7af88e0502d1d7c
+0e4a5c8bc04db916505fcdc77a4730c1da0f031092e57ca8e54b368b5b288841
 ```
 
 ## Features
