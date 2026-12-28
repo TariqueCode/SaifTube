@@ -14,7 +14,7 @@ This repository is the official home for SaifTube APK downloads and releases.
 4. If Android asks, allow your browser or file manager to **install unknown apps**.
 5. Tap **Install**, then open SaifTube.
 
-Future updates can be checked and installed from within the app.
+Future updates can be checked and installed from within the app via About, then Check updates.
 
 ## Release information
 
@@ -24,13 +24,13 @@ Future updates can be checked and installed from within the app.
 | Package | `bd.info.saif.tube` |
 | Minimum Android | 6.0 (API 23) |
 | Target Android | 15 (API 35) |
-| APK size | 3,340,504 bytes (3.19 MB) |
+| APK size | 3,356,888 bytes (3.20 MB) |
 | Official channel | [SaifTube on Telegram](https://t.me/Saif_Tube) |
 
 **APK SHA-256**
 
 ```text
-874f1d3eb30bfb1b5cc38ac077266f65135c0920cee90823c44c08e76f0af5c4
+a831fca811bcccdc8006d30282506860352513c07a627239362c532fc18a615f
 ```
 
 ## Features
@@ -106,7 +106,7 @@ Future updates can be checked and installed from within the app.
 ### Settings and updates
 
 - Theme mode and accent colour, language, country (trending), default quality, autoplay, playback in feeds, miniplayer type, exit mode (background or popup), and more.
-- **In-app updates:** SaifTube checks this repository for new releases and can download and install updates from within the app.
+- **In-app updates:** SaifTube checks this repository for new releases and can download and install updates from within the app via About, then Check updates.
 
 ## Known limitations
 
