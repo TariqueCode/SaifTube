@@ -1,6 +1,6 @@
 # SaifTube
 
-**SaifTube** is a lightweight Android YouTube client with a beautiful Liquid Glass design, its own player, downloads, background and popup playback, Shorts, inline feed previews, and accent themes.
+**SaifTube** is a lightweight Android YouTube client with a beautiful Liquid Glass design, its own player, downloads, background and popup playback, Shorts, inline feed previews, accent themes, and an Android TV mode designed for use with a TV remote.
 
 This repository is the official home for SaifTube APK downloads and releases.
 
@@ -24,16 +24,20 @@ Future updates can be checked and installed from within the app via About, then 
 | Package | `bd.info.saif.tube` |
 | Minimum Android | 6.0 (API 23) |
 | Target Android | 15 (API 35) |
-| APK size | 3,356,888 bytes (3.20 MB) |
+| APK size | 3,365,152 bytes (3.21 MB) |
 | Official channel | [SaifTube on Telegram](https://t.me/Saif_Tube) |
 
 **APK SHA-256**
 
 ```text
-a831fca811bcccdc8006d30282506860352513c07a627239362c532fc18a615f
+f509faf824a4b8dbeaab060af6292dfece0bbf33216e85b7b910feaa54b66c0f
 ```
 
 ## Features
+
+### Android TV mode
+
+- Android TV mode with a big-screen interface designed to be navigated with a TV remote.
 
 ### Home, search, and feed
 
