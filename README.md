@@ -9,19 +9,19 @@ This repository is the official home for SaifTube APK downloads and releases.
 ## Download and installation
 
 1. Open the [latest release](https://github.com/TariqueCode/SaifTube/releases/latest).
-2. Download **`SaifTube-v1.0.3.apk`**.
+2. Download **`SaifTube-v1.0.0.apk`**.
 3. Open the downloaded file on your Android device.
 4. If Android asks, allow your browser or file manager to **install unknown apps**.
 5. Tap **Install**, then open SaifTube.
 
 Future updates can be checked and installed from within the app via About, then Check updates.
-- **Smart banner:** the in-app update banner is now smarter in v1.0.3.
+- **What's new in v1.0.0:** popup player updated, Shorts improved, better low-network behavior, and updated bars.
 
 ## Release information
 
 | Item | Details |
 | --- | --- |
-| Latest version | 1.0.3 |
+| Latest version | 1.0.0 |
 | Package | `bd.info.saif.tube` |
 | Minimum Android | 6.0 (API 23) |
 | Target Android | 15 (API 35) |
@@ -31,7 +31,7 @@ Future updates can be checked and installed from within the app via About, then 
 **APK SHA-256**
 
 ```text
-9778a4a6808122fa21e7d0babe5a0f1ef0f535c8d4eaf351c467a3c2139e42c8
+9d1699737674fd4d53f76bc3c99f3ed70a70da50fb87219e9c927ddb88afe859
 ```
 
 ## Features
@@ -112,7 +112,7 @@ Future updates can be checked and installed from within the app via About, then 
 
 - Theme mode and accent colour, language, country (trending), default quality, autoplay, playback in feeds, miniplayer type, exit mode (background or popup), and more.
 - **In-app updates:** SaifTube checks this repository for new releases and can download and install updates from within the app via About, then Check updates.
-- **Smart banner:** the in-app update banner is now smarter in v1.0.3.
+- **What's new in v1.0.0:** popup player updated, Shorts improved, better low-network behavior, and updated bars.
 
 ## Known limitations
 
