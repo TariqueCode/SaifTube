@@ -9,29 +9,29 @@ This repository is the official home for SaifTube APK downloads and releases.
 ## Download and installation
 
 1. Open the [latest release](https://github.com/TariqueCode/SaifTube/releases/latest).
-2. Download **`SaifTube-v1.0.0.apk`**.
+2. Download **`SaifTube.apk`**.
 3. Open the downloaded file on your Android device.
 4. If Android asks, allow your browser or file manager to **install unknown apps**.
 5. Tap **Install**, then open SaifTube.
 
 Future updates can be checked and installed from within the app via About, then Check updates.
-- **What's new in v1.0.0:** popup player updated, Shorts improved, better low-network behavior, and updated bars.
+- **What's new in v1.0.0 (r3):** Shorts preload with no spinner, ad filter, no blink on scroll/tab switching, scrub bar always visible, and bottom navigation re-tap behaves like the official app.
 
 ## Release information
 
 | Item | Details |
 | --- | --- |
-| Latest version | 1.0.0 |
+| Latest version | 1.0.0 (v1.0.0-r3) |
 | Package | `bd.info.saif.tube` |
 | Minimum Android | 6.0 (API 23) |
 | Target Android | 15 (API 35) |
-| APK size | 3,360,984 bytes (3.21 MB) |
+| APK size | 3,369,176 bytes (3.21 MB) |
 | Official channel | [SaifTube on Telegram](https://t.me/Saif_Tube) |
 
 **APK SHA-256**
 
 ```text
-9d1699737674fd4d53f76bc3c99f3ed70a70da50fb87219e9c927ddb88afe859
+7678aa1b3de1f508c70a0642ab3d94cee6a687bda4897516e283c7ea6b04e7c5
 ```
 
 ## Features
@@ -112,7 +112,7 @@ Future updates can be checked and installed from within the app via About, then 
 
 - Theme mode and accent colour, language, country (trending), default quality, autoplay, playback in feeds, miniplayer type, exit mode (background or popup), and more.
 - **In-app updates:** SaifTube checks this repository for new releases and can download and install updates from within the app via About, then Check updates.
-- **What's new in v1.0.0:** popup player updated, Shorts improved, better low-network behavior, and updated bars.
+- **What's new in v1.0.0 (r3):** Shorts preload with no spinner, ad filter, no blink on scroll/tab switching, scrub bar always visible, and bottom navigation re-tap behaves like the official app.
 
 ## Known limitations
 
