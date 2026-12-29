@@ -15,13 +15,13 @@ This repository is the official home for SaifTube APK downloads and releases.
 5. Tap **Install**, then open SaifTube.
 
 Future updates can be checked and installed from within the app via About, then Check updates.
-- **What's new in v1.0.0 (r4):** Shorts preload with no spinner, ad filter, no blink on scroll/tab switching, scrub bar always visible, and bottom navigation re-tap behaves like the official app.
+- **What's new in v1.0.0 (r5):** Shorts preload with no spinner, ad filter, no blink on scroll/tab switching, scrub bar always visible, and bottom navigation re-tap behaves like the official app.
 
 ## Release information
 
 | Item | Details |
 | --- | --- |
-| Latest version | 1.0.0 (v1.0.0-r4) |
+| Latest version | 1.0.0 (v1.0.0-r5) |
 | Package | `bd.info.saif.tube` |
 | Minimum Android | 6.0 (API 23) |
 | Target Android | 15 (API 35) |
@@ -31,7 +31,7 @@ Future updates can be checked and installed from within the app via About, then 
 **APK SHA-256**
 
 ```text
-3a79f8662dac4f34d7183f9ba85b59f3a5afd82065772bfd847989ec64e5d256
+81b6e3a7a4b82750cb83e0de86fdffd409fe886f814b1dc2adf3933e27658823
 ```
 
 ## Features
@@ -112,7 +112,7 @@ Future updates can be checked and installed from within the app via About, then 
 
 - Theme mode and accent colour, language, country (trending), default quality, autoplay, playback in feeds, miniplayer type, exit mode (background or popup), and more.
 - **In-app updates:** SaifTube checks this repository for new releases and can download and install updates from within the app via About, then Check updates.
-- **What's new in v1.0.0 (r4):** Shorts preload with no spinner, ad filter, no blink on scroll/tab switching, scrub bar always visible, and bottom navigation re-tap behaves like the official app.
+- **What's new in v1.0.0 (r5):** Shorts preload with no spinner, ad filter, no blink on scroll/tab switching, scrub bar always visible, and bottom navigation re-tap behaves like the official app.
 
 ## Known limitations
 
