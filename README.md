@@ -15,23 +15,23 @@ This repository is the official home for SaifTube APK downloads and releases.
 5. Tap **Install**, then open SaifTube.
 
 Future updates can be checked and installed from within the app via About, then Check updates.
-- **Latest release — v1.0.0 (r9):** the newest SaifTube build, replacing r8 as the only published release. Shorts preload with no spinner, ad filter, no blink on scroll/tab switching, scrub bar always visible, and bottom navigation re-tap behaves like the official app.
+- **Latest release — v1.0.0 (r10):** the newest SaifTube build, replacing r9 as the only published release. Shorts preload with no spinner, ad filter, no blink on scroll/tab switching, scrub bar always visible, and bottom navigation re-tap behaves like the official app.
 
 ## Release information
 
 | Item | Details |
 | --- | --- |
-| Latest version | 1.0.0 (v1.0.0-r9) |
+| Latest version | 1.0.0 (v1.0.0-r10) |
 | Package | `bd.info.saif.tube` |
 | Minimum Android | 6.0 (API 23) |
 | Target Android | 15 (API 35) |
-| APK size | 3,373,272 bytes (3.22 MB) |
+| APK size | 3,377,368 bytes (3.22 MB) |
 | Official channel | [SaifTube on Telegram](https://t.me/Saif_Tube) |
 
 **APK SHA-256**
 
 ```text
-8d4996641719727e666bd208295128699aeb2308ccbdd7d8eeb951133d55591f
+1276188fa9e18ba21f6648072be7ab655339d71f955b5d399dd063c8df0301a2
 ```
 
 ## Features
@@ -112,7 +112,7 @@ Future updates can be checked and installed from within the app via About, then 
 
 - Theme mode and accent colour, language, country (trending), default quality, autoplay, playback in feeds, miniplayer type, exit mode (background or popup), and more.
 - **In-app updates:** SaifTube checks this repository for new releases and can download and install updates from within the app via About, then Check updates.
-- **Latest release — v1.0.0 (r9):** the newest SaifTube build, replacing r8 as the only published release. Shorts preload with no spinner, ad filter, no blink on scroll/tab switching, scrub bar always visible, and bottom navigation re-tap behaves like the official app.
+- **Latest release — v1.0.0 (r10):** the newest SaifTube build, replacing r9 as the only published release. Shorts preload with no spinner, ad filter, no blink on scroll/tab switching, scrub bar always visible, and bottom navigation re-tap behaves like the official app.
 
 ## Known limitations
 
