@@ -15,13 +15,13 @@ This repository is the official home for SaifTube APK downloads and releases.
 5. Tap **Install**, then open SaifTube.
 
 Future updates can be checked and installed from within the app via About, then Check updates.
-- **Latest release — v1.0.0 (r8):** the newest SaifTube build, replacing r7 as the only published release. Shorts preload with no spinner, ad filter, no blink on scroll/tab switching, scrub bar always visible, and bottom navigation re-tap behaves like the official app.
+- **Latest release — v1.0.0 (r9):** the newest SaifTube build, replacing r8 as the only published release. Shorts preload with no spinner, ad filter, no blink on scroll/tab switching, scrub bar always visible, and bottom navigation re-tap behaves like the official app.
 
 ## Release information
 
 | Item | Details |
 | --- | --- |
-| Latest version | 1.0.0 (v1.0.0-r8) |
+| Latest version | 1.0.0 (v1.0.0-r9) |
 | Package | `bd.info.saif.tube` |
 | Minimum Android | 6.0 (API 23) |
 | Target Android | 15 (API 35) |
@@ -31,7 +31,7 @@ Future updates can be checked and installed from within the app via About, then 
 **APK SHA-256**
 
 ```text
-c6133dc606038169b06e6471aeb8c2084fa529425f0262b0e8cba3479d884d25
+8d4996641719727e666bd208295128699aeb2308ccbdd7d8eeb951133d55591f
 ```
 
 ## Features
@@ -112,7 +112,7 @@ c6133dc606038169b06e6471aeb8c2084fa529425f0262b0e8cba3479d884d25
 
 - Theme mode and accent colour, language, country (trending), default quality, autoplay, playback in feeds, miniplayer type, exit mode (background or popup), and more.
 - **In-app updates:** SaifTube checks this repository for new releases and can download and install updates from within the app via About, then Check updates.
-- **Latest release — v1.0.0 (r8):** the newest SaifTube build, replacing r7 as the only published release. Shorts preload with no spinner, ad filter, no blink on scroll/tab switching, scrub bar always visible, and bottom navigation re-tap behaves like the official app.
+- **Latest release — v1.0.0 (r9):** the newest SaifTube build, replacing r8 as the only published release. Shorts preload with no spinner, ad filter, no blink on scroll/tab switching, scrub bar always visible, and bottom navigation re-tap behaves like the official app.
 
 ## Known limitations
 
