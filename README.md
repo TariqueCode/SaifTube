@@ -15,24 +15,32 @@ This repository is the official home for SaifTube APK downloads and releases.
 5. Tap **Install**, then open SaifTube.
 
 Future updates can be checked and installed from within the app via About, then Check updates.
-- **Latest release — v1.0.0 (r11):** the newest SaifTube build, replacing r10 as the only published release. Shorts preload with no spinner, ad filter, no blink on scroll/tab switching, scrub bar always visible, and bottom navigation re-tap behaves like the official app.
+- **Latest release — v1.1.0:** recommendations are on by default with a Settings control; a new **Remove Shorts** toggle (off by default) can remove Shorts from Home, search results, and related videos and switch the bottom navigation to Home · Subscriptions · Library · Downloads; and all bottom-navigation icons are now equal in size. The previous v1.0.0 (r11) release remains available on the Releases page.
 
 ## Release information
 
 | Item | Details |
 | --- | --- |
-| Latest version | 1.0.0 (v1.0.0-r11) |
+| Latest version | 1.1.0 (v1.1.0) |
 | Package | `bd.info.saif.tube` |
 | Minimum Android | 6.0 (API 23) |
 | Target Android | 15 (API 35) |
-| APK size | 3,377,368 bytes (3.22 MB) |
+| APK size | 3,381,464 bytes (3.22 MB) |
 | Official channel | [SaifTube on Telegram](https://t.me/Saif_Tube) |
 
 **APK SHA-256**
 
 ```text
-514ba0b37fab6de24d44e8b0c215e977e701fa5984afde6adcf7812062c7a547
+ca123aad79e0648206ff63099aa889df029efe96dac9223a592a4a2c4cd506e8
 ```
+
+## What's new in v1.1.0
+
+- **Recommendations control** — Recommendations are **on by default**, and you can turn them on or off at any time from **Settings**.
+- **Remove Shorts toggle** — This new Settings option is **off by default**. When you turn it on, Shorts are removed from **Home**, **search results**, and **related / up-next videos**, and the bottom navigation becomes **Home · Subscriptions · Library · Downloads**.
+- **Equal navigation icons** — All bottom-navigation icons are now the **same size** for a cleaner, more balanced navigation bar.
+
+The previous **v1.0.0 (r11)** release remains available on the [Releases page](https://github.com/TariqueCode/SaifTube/releases) if you need it.
 
 ## Features
 
@@ -112,7 +120,7 @@ Future updates can be checked and installed from within the app via About, then 
 
 - Theme mode and accent colour, language, country (trending), default quality, autoplay, playback in feeds, miniplayer type, exit mode (background or popup), and more.
 - **In-app updates:** SaifTube checks this repository for new releases and can download and install updates from within the app via About, then Check updates.
-- **Latest release — v1.0.0 (r11):** the newest SaifTube build, replacing r10 as the only published release. Shorts preload with no spinner, ad filter, no blink on scroll/tab switching, scrub bar always visible, and bottom navigation re-tap behaves like the official app.
+- **Latest release — v1.1.0:** recommendations are on by default with a Settings control; a new **Remove Shorts** toggle (off by default) can remove Shorts from Home, search results, and related videos and switch the bottom navigation to Home · Subscriptions · Library · Downloads; and all bottom-navigation icons are now equal in size. The previous v1.0.0 (r11) release remains available on the Releases page.
 
 ## Known limitations
 
